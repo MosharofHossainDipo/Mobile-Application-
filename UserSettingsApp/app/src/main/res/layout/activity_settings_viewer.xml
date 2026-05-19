@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:id="@+id/llContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Saved Preferences"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:id="@+id/tvPlaceholder"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="No settings saved. Go back and save your preferences."
+            android:visibility="gone" />
+
+        <!-- Programmatically add rows here or use static CardViews -->
+        <TextView android:id="@+id/tvDisplaySettings" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="16sp" />
+
+        <TextView android:id="@+id/tvLastSaved" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:textStyle="italic" />
+
+        <Button android:id="@+id/btnEdit" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Edit Settings" android:layout_marginTop="24dp" />
+    </LinearLayout>
+</ScrollView>
